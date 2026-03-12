@@ -12,8 +12,16 @@ botao.addEventListener("click", ()=>{
         mensagem.className = "text-danger fw-bold";
     }else{
         let li = document.createElement("li");
-        li.innerText = tarefa;
         li.className = "list-group-item";
+        li.innerText = tarefa;
+        let btnRemover = document.createElement("button");
+        btnRemover.innerText = "Remover";
+        btnRemover.className = "btn btn-danger btn-sm ms-2";
+        btnRemover.addEventListener("click", ()=>{
+            li.remove();
+        });
+
+        li.appendChild(btnRemover);
         lista.appendChild(li);
         inputTarefa.value = "";
         mensagem.innerText = "Tarefa adicionada com sucesso";
@@ -21,4 +29,4 @@ botao.addEventListener("click", ()=>{
 
     }
 
-});
+})
