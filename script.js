@@ -1,14 +1,10 @@
-let nome = document.querySelector("#nome");
+let texto = document.querySelector("#texto");
 
 let botao = document.querySelector("#botao");
-
-let mensagem = document.querySelector("#mensagem");
 
 
 botao.addEventListener("click", ()=>{
 
-    let nomeInput = nome.value;
+    texto.innerText = "Texto alterado com JavaScript!";
 
-    mensagem.innerText = "Olá, " + nomeInput + "! Seja bem vindo.";
-
-})
+});
